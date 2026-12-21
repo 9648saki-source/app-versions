@@ -1,49 +1,49 @@
 {
-  "yotei-form": {
-    "build": 94,
-    "version": "1.0.94"
-  },
-  "kirinuki-widget": {
-    "build": 60,
-    "version": "1.0.60"
-  },
-  "gamen-memo": {
-    "build": 99,
-    "version": "99"
-  },
-  "appbetsu-note": {
-    "build": 38,
-    "version": "38"
-  },
-  "tametoku-memo": {
-    "build": 45,
-    "version": "1.0.45"
-  },
-  "adguard-link": {
-    "build": 115,
-    "version": "1.0.115"
-  },
-  "narabe-memo": {
-    "build": 56,
-    "version": "56"
-  },
-  "blocker-mark": {
-    "build": 77,
-    "version": "77"
-  },
-  "tsuchi-memo": {
-    "build": 10,
-    "version": "10"
-  },
-  "sousa-assist": {
-    "build": 113,
-    "version": "113"
-  },
-  "tsuchi-modoshi": {
-    "build": 21
-  },
-  "ichiran-memo": {
-    "build": 71,
-    "version": "71"
-  }
+ "yotei-form": {
+  "build": 94,
+  "version": "1.0.94"
+ },
+ "kirinuki-widget": {
+  "build": 60,
+  "version": "1.0.60"
+ },
+ "gamen-memo": {
+  "build": 100,
+  "version": "100"
+ },
+ "appbetsu-note": {
+  "build": 38,
+  "version": "38"
+ },
+ "tametoku-memo": {
+  "build": 45,
+  "version": "1.0.45"
+ },
+ "adguard-link": {
+  "build": 115,
+  "version": "1.0.115"
+ },
+ "narabe-memo": {
+  "build": 56,
+  "version": "56"
+ },
+ "blocker-mark": {
+  "build": 77,
+  "version": "77"
+ },
+ "tsuchi-memo": {
+  "build": 10,
+  "version": "10"
+ },
+ "sousa-assist": {
+  "build": 113,
+  "version": "113"
+ },
+ "tsuchi-modoshi": {
+  "build": 21
+ },
+ "ichiran-memo": {
+  "build": 71,
+  "version": "71"
+ }
 }
