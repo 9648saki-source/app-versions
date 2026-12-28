@@ -45,5 +45,9 @@
  "ichiran-memo": {
   "build": 147,
   "version": "147"
+ },
+ "oshirase-tool": {
+  "build": 3,
+  "version": "3"
  }
 }
